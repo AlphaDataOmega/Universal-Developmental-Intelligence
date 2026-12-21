@@ -1,0 +1,4 @@
+key mean 0.02078125 min 0.0 max 0.078125
+additive mean 0.019140625 min 0.0 max 0.1015625
+relational mean 1.0 min 1.0 max 1.0
+negative control 0.0234375
