@@ -6,7 +6,7 @@
 
 **What does an experience leave behind?** UDI explores whether co-occurring signals can become memory, and whether a learned relationship can transfer to a situation a system has never experienced.
 
-[Try UDI Lab](https://ado-udi-lab.alphadataomega.chatgpt.site) · [Read the working paper](research/UDI_Research_Paper.pdf) · [Research notes and methodology](research/README.md)
+[Try UDI Lab](https://udi.ado.earth) · [Read the working paper](research/UDI_Research_Paper.pdf) · [Research notes and methodology](research/README.md)
 
 ## See it work
 
