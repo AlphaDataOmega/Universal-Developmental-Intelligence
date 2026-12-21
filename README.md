@@ -50,13 +50,15 @@ node tests/experiment.test.js
 | `research/` | Working paper, experiment, methodology, and reproducible original results |
 | `tests/` | Assertions for held-out evaluation and negative controls |
 | `assets/` | Original monochrome illustrations and measured results |
-| `LICENSE` | AlphaDataOmega.com licensing notice |
+| `LICENSE` | PolyForm Noncommercial License 1.0.0 |
 
 ## License
 
 Copyright © 2026 AlphaDataOmega. All rights reserved.
 
-**License available upon special request through [AlphaDataOmega.com](https://alphadataomega.com/).** See [LICENSE](LICENSE). No standard open-source license is asserted.
+UDI software is available under the [PolyForm Noncommercial License 1.0.0](LICENSE). Noncommercial use, modification and distribution are permitted under its terms. See [NOTICE](NOTICE).
+
+**Commercial licensing is available upon special request through [AlphaDataOmega.com](https://alphadataomega.com/).** UDI is publicly source-available for transparency, research and experimentation; it is not OSI-approved open source.
 
 ---
 
